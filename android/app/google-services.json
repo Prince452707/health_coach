@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "104483300968",
+    "project_id": "ai-coach-67863",
+    "storage_bucket": "ai-coach-67863.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:104483300968:android:b29ec36a5a15c6ecb2bddd",
+        "android_client_info": {
+          "package_name": "com.example.health_coach"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "104483300968-j908dktkoqkr6s88k271kufluvel4tpc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.health_coach",
+            "certificate_hash": "d52caeb40144fedfe12c6bec12c6377e50d74b94"
+          }
+        },
+        {
+          "client_id": "104483300968-3g2oprnp1f13i5ldem48rrbttuik3brd.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtJHxPev9bPEAGAJGzlSLDEVxxjJz2jfg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "104483300968-3g2oprnp1f13i5ldem48rrbttuik3brd.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "104483300968-j24d4umtkq2q2ijrm654b1jt0v882bt8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.healthCoach"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
